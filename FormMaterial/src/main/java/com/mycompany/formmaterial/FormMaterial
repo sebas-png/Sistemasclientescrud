@@ -1,0 +1,101 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.formmaterial;
+
+/**
+ *
+ * @author shdez
+ */
+public class FormMaterial extends JFrame {
+    
+    private JtextField txtFolio, txtNombre, txtCantidad, txtCosto;
+    private JcheckBox chkAgotado;
+    private JButton btnGuardar, btnLimpiar;
+    private Jtable tabla;
+    private DefaultTableModel, modelo;
+    
+    public FormMaterial() {
+        
+        setTitle("Registro de Materiales - Taller 360");
+        setSize(600, 400);
+
+setLocationRelativeTo(null);
+
+setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+setLayout(null);
+
+    // Labels
+    JLabel lblFolio = new JLabel("Folio:");
+lblFolio.setBounds(30, 60, 100, 25);
+add(lblFolio);
+
+    JLabel lblNombre = new Jlabel("Nombre:");
+lblNombre.setBounds(30, 90, 100, 25);
+add(lblNombre);
+
+   JLabel lblCosto = new JLabel("costo unitario:");
+lblCosto.setBounds(30, 120, 120, 25);
+add(lblCosto);
+
+   JLabel lblCantidad = new JLabel("cantidad:");
+lblCantidad.setBounds(30, 90, 100, 25);
+add(lblCantidad);
+
+   // TextFields
+   txtFolio = new JTextField();
+   txtFolio.setBounds(250, 30, 150, 25);
+   add(txtFolio);
+
+   txtNombre = new JTextField();
+   txtNombre.setBounds(150, 60, 150, 25);
+   add(txtNombre);
+
+   txtCantidad = new JTextField();
+   txtCantidad.setBounds(150, 90, 150, 25);
+   add(txtCantidad);
+
+   txtCosto = new JTextField();
+   txtCosto.setBounds(150, 120, 150, 25);
+   add(txtCosto);
+   
+   // checkbox
+   chkAgotado = new JCheckBox("Agotado");
+   chkAgotado.setBounds(150, 150, 100, 25);
+   add(chkAgostado);
+
+   // Botones
+   btnGuardar = new JButton("Guardar");
+   btnGuardar.setBounds(350, 80, 120, 30);
+   add(chkAgotado);
+
+   btnLimpiar = new JButton("Guardar");
+   btnLimpiar.setBounds(350, 80, 120, 30);
+   add(btnLimpiar);
+
+   // Tabla
+   modelo = new DefaultTableModel();
+   modelo.addColumn("Folio");
+   modelo.addColumn("Nombre");
+   modelo.addColumn("Cantidad");
+   modelo.addColumn("Costo");
+   modelo.addColumn("Agotado");
+
+   tabla = new JTable(modelo);
+   JScrollpane scroll = new JScrollpane(tabla);
+   scroll.setBounds(30, 200, 520, 130);
+    }
+
+    public static void main(String[] args) {
+        System.out.println("Hello World!");
+    }
+
+    private void setTitle(String registro_de_Materiales__Taller_360) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
+    private void setSize(int i, int i0) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+}
